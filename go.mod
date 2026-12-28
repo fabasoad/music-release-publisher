@@ -5,9 +5,9 @@ go 1.27.4
 require (
 	github.com/PuerkitoBio/goquery v1.14.0
 	github.com/stretchr/testify v1.12.1
-	github.com/tirthpatell/threads-go v1.15.0
+	github.com/tirthpatell/threads-go v1.16.0
 	golang.org/x/text v0.45.0
-	google.golang.org/genai v1.84.0
+	google.golang.org/genai v1.85.0
 )
 
 require (
